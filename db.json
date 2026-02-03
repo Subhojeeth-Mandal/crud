@@ -1,0 +1,40 @@
+{
+  "Users": [
+    {
+      "id": "1",
+      "name": "Ramu",
+      "username": "Ramu123",
+      "email": "Ramu123@gmail.com"
+    },
+    {
+      "id": "2",
+      "name": "Raju",
+      "username": "Raju112",
+      "email": "Raju121@gmail.com"
+    },
+    {
+      "id": "3",
+      "name": "Raj",
+      "username": "Raj89",
+      "email": "Raj908@gmail.com"
+    },
+    {
+      "id": "4",
+      "name": "Rahul",
+      "username": "Rahul_K",
+      "email": "RahulKumar123@gmail.com"
+    },
+    {
+      "id": "5",
+      "name": "Rakesh",
+      "username": "Rakesh222",
+      "email": "Rakesh5432@gmail.com"
+    },
+    {
+      "id": "6",
+      "name": "Vijay",
+      "username": "Vijay709",
+      "email": "Vijay901@gmail.com"
+    }
+  ]
+}
